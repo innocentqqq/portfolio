@@ -34,11 +34,12 @@
     <!-- About -->
     <section class="card">
       <h2>About Me</h2>
-      <p>Third-year Information Technology student at Krirk University focused on modern AI and machine learning.
-         I work in Python with data and ML tooling such as Pandas, NumPy, and scikit-learn — from data pipelines and
-         feature engineering to model training, evaluation, and deployment. I'm interested in the full ML lifecycle:
-         reproducible experiments, versioned workflows, CI/CD, automated testing, and clean, maintainable systems
-         that take ideas from notebook to production.</p>
+      <p>Third-year Information Technology student at Krirk University building experience across AI, embedded
+         systems, and Linux-based infrastructure. I work in Python — from data pipelines and ML tooling like Pandas,
+         NumPy, and scikit-learn to MicroPython on ESP32 boards with sensors, MQTT telemetry, and cloud dashboards.
+         I'm interested in the full lifecycle of a system: clean data, reproducible experiments, CI/CD, automated
+         testing, and reliable deployment — whether it's a smart corridor lighting prototype or an AI-assisted
+         DevOps learning tool.</p>
     </section>
 
     <!-- Skills -->
@@ -49,13 +50,13 @@
           <h3>Programming</h3>
           <a href="#" class="link-button"><img src="images/py_0.png" alt="Python" class="skill-logo"> Python</a>
           <a href="#" class="link-button"><img src="images/js_0.png" alt="JavaScript" class="skill-logo" onerror="this.parentNode.removeChild(this)"> JavaScript</a>
-          <a href="#" class="link-button"><span class="txt-logo">&#128187;</span> Prompt Engineering</a>
+          <a href="#" class="link-button"><span class="txt-logo">&#129504;</span> AI &amp; Machine Learning</a>
         </div>
         <div class="skill-group">
           <h3>Web Development</h3>
           <a href="#" class="link-button"><img src="images/ht_0.png" alt="HTML" class="skill-logo"> HTML</a>
           <a href="#" class="link-button"><img src="images/cs_0.png" alt="CSS" class="skill-logo"> CSS</a>
-          <a href="#" class="link-button"><span class="txt-logo">&#128225;</span> Flask</a>
+          <a href="#" class="link-button"><span class="txt-logo">&#128225;</span> FastAPI · Express</a>
         </div>
         <div class="skill-group">
           <h3>Data &amp; Databases</h3>
@@ -68,6 +69,20 @@
           <a href="#" class="link-button"><span class="txt-logo">&#128218;</span> OOP · DSA · Algorithms</a>
           <a href="#" class="link-button"><span class="txt-logo">&#128279;</span> Networking · Troubleshooting</a>
           <a href="#" class="link-button"><img src="images/github.png" alt="Git" class="skill-logo"> Git · GitHub · Linux</a>
+        </div>
+        <div class="skill-group">
+          <h3>Embedded &amp; IoT</h3>
+          <a href="#" class="link-button"><span class="txt-logo">&#128268;</span> ESP32 · MicroPython</a>
+          <a href="#" class="link-button"><span class="txt-logo">&#128161;</span> Sensors · NeoPixel</a>
+          <a href="#" class="link-button"><span class="txt-logo">&#128279;</span> MQTT · Adafruit IO / Blynk</a>
+          <a href="#" class="link-button"><span class="txt-logo">&#128295;</span> Wokwi Simulator</a>
+        </div>
+        <div class="skill-group">
+          <h3>Systems &amp; DevOps</h3>
+          <a href="#" class="link-button"><span class="txt-logo">&#128039;</span> Linux · Arch / Omarchy</a>
+          <a href="#" class="link-button"><span class="txt-logo">&#128187;</span> Shell · Niri · Dotfiles</a>
+          <a href="#" class="link-button"><span class="txt-logo">&#128279;</span> Git · GitHub · CI/CD</a>
+          <a href="#" class="link-button"><span class="txt-logo">&#128274;</span> SSH · Lab VMs</a>
         </div>
       </div>
     </section>
@@ -115,17 +130,53 @@
     <!-- Projects -->
     <section class="card">
       <h2>Projects</h2>
-      <div class="projects-grid">
-        <a href="https://github.com/innocentqqq/srms" target="_blank" class="project-card">
-          <h3>Learning Management System</h3>
-          <p>Full-stack web-based LMS: user/course management, SQLite database, responsive UI.</p>
-          <span class="project-tech">Python · Flask · JS · SQLite</span>
-        </a>
-        <a href="https://github.com/innocentqqq/forge-backend" target="_blank" class="project-card">
-          <h3>Forge Backend</h3>
-          <p>3D printing marketplace API built with Express and Supabase, with shared TypeScript types and an Expo mobile app.</p>
-          <span class="project-tech">TypeScript · Node.js · Express · Supabase</span>
-        </a>
+
+      <div class="qual-group">
+        <h3>Software &amp; Web</h3>
+        <div class="projects-grid">
+          <a href="https://github.com/innocentqqq/srms" target="_blank" class="project-card">
+            <h3>School Result Management System</h3>
+            <p>Web-based LMS and result system with role-based access, exams, marks, gradebook, and report cards.</p>
+            <span class="project-tech">Python · FastAPI · SQLAlchemy · PostgreSQL</span>
+          </a>
+          <a href="https://github.com/innocentqqq/forge-backend" target="_blank" class="project-card">
+            <h3>Forge Backend</h3>
+            <p>3D printing marketplace API built with Express and Supabase, with shared TypeScript types and an Expo mobile app.</p>
+            <span class="project-tech">TypeScript · Node.js · Express · Supabase</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="qual-group">
+        <h3>IoT &amp; Embedded Systems</h3>
+        <div class="projects-grid">
+          <a href="https://wokwi.com/projects/480744111415168001" target="_blank" class="project-card">
+            <h3>Ghost Light</h3>
+            <p>Smart corridor light trail: an ESP32 learns the empty-corridor baseline, tracks a walker with ultrasonic sensing, dims in daylight, streams telemetry to Adafruit IO, and sends LINE loitering alerts.</p>
+            <span class="project-tech">MicroPython · ESP32 · HC-SR04 · NeoPixel · MQTT</span>
+          </a>
+          <a href="https://wokwi.com/projects/480677303893297153" target="_blank" class="project-card">
+            <h3>Smart Home Light Control</h3>
+            <p>IoT lab controlling an ESP32 LED from the Blynk mobile app through a virtual pin over Wi-Fi, with live serial feedback.</p>
+            <span class="project-tech">MicroPython · ESP32 · Blynk IoT · Wokwi</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="qual-group">
+        <h3>AI &amp; Linux / DevOps</h3>
+        <div class="projects-grid">
+          <div class="project-card">
+            <h3>Enterprise Linux &amp; DevOps Mentor Agent</h3>
+            <p>An AI mentor that plans study sessions, generates quizzes, checks pasted lab evidence from a Linux VM, and tracks mastery with spaced repetition — currently in development.</p>
+            <span class="project-tech">Python · SQLite · Linux / SSH · AI agent · In progress</span>
+          </div>
+          <a href="https://github.com/innocentqqq/niri-dotfiles" target="_blank" class="project-card">
+            <h3>Linux Desktop Automation</h3>
+            <p>Reproducible Arch/Omarchy setup with Niri, Ghostty, Neovim, helper scripts, and a one-command installer that restores the whole environment.</p>
+            <span class="project-tech">Linux · Shell · Niri · Dotfiles</span>
+          </a>
+        </div>
       </div>
     </section>
 
